@@ -1,1 +1,2 @@
 # TeamSpeak-ServerNotes
+Teamspeak server setup must be managed via linux user which is not a sudoer management then should be safe through using ufw you should only allow ports which your server hosts in terms of teamspeak you would only need "9987","10011","30033" most important thing to control is if these ports are being listened moreover maybe making it run automatically if the electricity is gone or if the machine is broken since There is no important data there I did not see any steps to log data since its a server which friends use.
